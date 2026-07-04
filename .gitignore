@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated output (not source)
+snapshot.json
+
+# Editor/OS junk
+.vscode/
+.idea/
+.DS_Store
